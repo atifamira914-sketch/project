@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Restaurant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Poppins",sans-serif;
+      color:#fff;
+      line-height:1.6;
+      background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop") center/cover no-repeat fixed;
+    }
+    header{background:rgba(0,0,0,0.7);padding:15px 30px;position:sticky;top:0;z-index:50}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav .logo{font-size:24px;font-weight:800;color:#ff9800}
+    nav .links a{margin:0 10px;color:#fff;text-decoration:none;font-weight:600}
+    nav .links a:hover{color:#ff9800}
+
+    .hero{height:80vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative}
+    .hero h1{font-size:50px;margin-bottom:10px;color:#ff9800;text-shadow:2px 2px 5px #000}
+    .hero p{font-size:20px;text-shadow:1px 1px 4px #000}
+
+    section{padding:60px 20px;max-width:1200px;margin:auto;background:rgba(0,0,0,0.6);border-radius:12px;margin-top:40px}
+    h2{text-align:center;font-size:32px;margin-bottom:30px;color:#ff9800}
+
+    /* Menu */
+    .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .dish{background:rgba(255,255,255,0.1);border-radius:10px;overflow:hidden;backdrop-filter:blur(6px)}
+    .dish img{width:100%;height:180px;object-fit:cover}
+    .dish h3{margin:15px;font-size:20px;color:#fff}
+    .dish p{margin:0 15px 15px;color:#ddd}
+    .dish span{display:block;margin:0 15px 15px;font-weight:700;color:#ff9800}
+
+    /* Gallery */
+    .gallery{columns:3 250px;column-gap:15px}
+    .gallery img{width:100%;border-radius:10px;margin-bottom:15px;box-shadow:0 4px 10px rgba(0,0,0,0.4)}
+
+    /* Reviews */
+    .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+    .review{background:rgba(255,255,255,0.1);padding:20px;border-radius:10px;backdrop-filter:blur(6px)}
+    .review p{margin-bottom:10px;color:#eee}
+    .review .name{font-weight:700;color:#ff9800}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    form{display:flex;flex-direction:column;gap:15px;background:rgba(255,255,255,0.1);padding:20px;border-radius:10px;backdrop-filter:blur(6px)}
+    input,textarea{padding:12px;border:1px solid #ccc;border-radius:8px;font-size:16px;width:100%}
+    button{padding:12px;border:none;background:#ff9800;color:#fff;font-size:18px;border-radius:8px;cursor:pointer}
+    button:hover{background:#e67e00}
+
+    footer{background:rgba(0,0,0,0.8);color:#ccc;text-align:center;padding:15px;margin-top:40px}
+    @media (max-width: 768px) {
+  header h1 {
+    font-size: 2em;
+  }
+
+  header p {
+    font-size: 1em;
+  }
+
+  .section {
+    padding: 40px 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">My Restaurant</div>
+      <div class="links">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="content">
+      <h1>Welcome to My Restaurant</h1>
+      <p>Delicious food, fresh flavors, and a cozy atmosphere</p>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu">
+      <div class="dish">
+        <img src="images/pizza.jpg" alt="Pizza">
+        <h3>Italian Pizza</h3>
+        <p>Thin crust, mozzarella cheese, and fresh veggies.</p>
+        <span>$12</span>
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=1200&auto=format&fit=crop" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>Grilled beef with lettuce, tomato, and special sauce.</p>
+        <span>$9</span>
+      </div>
+      <div class="dish">
+        <img src="images/salad.jpg" alt="Salad">
+        <h3>Healthy Salad</h3>
+        <p>Fresh greens with lemon and olive oil dressing.</p>
+        <span>$7</span>
+      </div>
+      <div class="dish">
+        <img src="images/paste.jpg" alt="Pasta">
+        <h3>Spaghetti Pasta</h3>
+        <p>Rich tomato sauce with parmesan cheese.</p>
+        <span>$11</span>
+      </div>
+      <div class="dish">
+        <img src="images/sh.jpg" alt="Sushi">
+        <h3>Fresh Sushi</h3>
+        <p>Selection of rolls with salmon, tuna, and avocado.</p>
+        <span>$15</span>
+      </div>
+      <div class="dish">
+        <img src="images/cholot.jpg" alt="Dessert">
+        <h3>Chocolate Cake</h3>
+        <p>Rich chocolate layers with cream frosting.</p>
+        <span>$6</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="Dish">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=800&auto=format&fit=crop" alt="Dish">
+      <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?q=80&w=800&auto=format&fit=crop" alt="Dish">
+      <img src="images/jpg3.jpg" alt="Dish">
+      <img src="images/jpg2.jpg" alt="Dish">
+      <img src="images/jpg1.jpg" alt="Dish">
+    </div>
+  </section>
+
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="reviews">
+      <div class="review">
+        <p>The food was absolutely delicious and fresh! 👌</p>
+        <span class="name">Mary</span>
+      </div>
+      <div class="review">
+        <p>Best pizza I've ever had. Highly recommend!</p>
+        <span class="name">John</span>
+      </div>
+      <div class="review">
+        <p>Cozy place with great atmosphere and friendly staff ❤</p>
+        <span class="name">Layla</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <div>
+        <h3>Information</h3>
+        <p>📍 Cairo, Egypt</p>
+        <p>📞 +20 100 000 0000</p>
+        <p>✉ info@restaurant.com</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 My Restaurant - All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
